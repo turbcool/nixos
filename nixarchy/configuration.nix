@@ -1,6 +1,7 @@
 {
   config,
   inputs,
+  lib,
   pkgs,
   ...
 }:
@@ -45,7 +46,6 @@ in
     gaming.enable = false;
     gaming.vr.enable = false;
     work.enable = true;
-    work.syncthing.enable = false;
   };
 
   # nixarchy's base already ships python3 (omarchy runtimeDeps + default
@@ -62,6 +62,12 @@ in
   # opencode on this host.
   agent.opencode.enable = false;
 
+  # nixarchy defaults to rootless Docker and deliberately leaves the rooted
+  # daemon off (no passwordless-root `docker` group). The shared
+  # common/modules/docker.nix enables rooted Docker for hydenix/wsl, so override
+  # it here and let nixarchy's rootless setup run.
+  virtualisation.docker.enable = lib.mkForce false;
+
   i18n.defaultLocale = profile.locale;
 
   users.users.${username} = {
@@ -71,7 +77,6 @@ in
       "wheel"
       "networkmanager"
       "video"
-      "docker"
     ];
     shell = pkgs.zsh;
   };

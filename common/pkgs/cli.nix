@@ -16,11 +16,11 @@ in
 
   config = lib.mkIf cfg.enable {
     # ripgrep, fd, unzip, lazygit, lazydocker, ffmpeg, gh and glab are nixarchy
-    # base on the desktop; wsl declares its own copies.
+    # base on the desktop; wsl declares its own copies. vim is nixarchy's
+    # apps.vim; hydenix and wsl declare it in their own configs.
     environment.systemPackages = with pkgs; [
       gdu
       wget
-      vim
       repomix
       sshpass
       gnumake

@@ -18,10 +18,10 @@ in
     # all owned by the agent-runtime module now (derived from the registry it
     # ships), so they are not declared here.
     # nodejs arrives from the runtime's programs.npm on every host; gcc is
-    # nixarchy base (`languageServer`), so wsl declares its own.
+    # nixarchy base (`languageServer`), so wsl declares its own. uv is nixarchy's
+    # apps.uv; hydenix and wsl declare it in their own configs.
     environment.systemPackages = with pkgs; [
       gitlab-ci-local
-      uv
     ];
   };
 }

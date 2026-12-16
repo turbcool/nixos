@@ -15,7 +15,5 @@
     work.enable = (lib.mkEnableOption "work modules") // {
       default = true;
     };
-
-    work.syncthing.enable = lib.mkEnableOption "Syncthing work profile";
   };
 }

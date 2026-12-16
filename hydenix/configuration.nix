@@ -48,8 +48,15 @@ in
     gaming.enable = true;
     gaming.vr.enable = false;
     work.enable = true;
-    work.syncthing.enable = false;
   };
+
+  # On nixarchy these come from its app selection instead; hydenix keeps its
+  # own copies because it does not import nixarchy-apps.nix.
+  environment.systemPackages = with pkgs; [
+    obsidian
+    uv
+    vim
+  ];
 
   i18n = {
     defaultLocale = "ru_RU.UTF-8";

@@ -201,6 +201,11 @@ in
     ffmpeg
     gcc
     yt-dlp
+
+    # nixarchy gets these from its app selection; shared modules no longer carry
+    # them.
+    uv
+    vim
   ];
 
   users.users.${username} = {

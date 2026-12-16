@@ -26,7 +26,7 @@
     # alacritty.enable = true;  #@ alacritty
     # foot.enable = true;  #@ foot
     # ghostty.enable = true;  #@ ghostty
-    # kitty.enable = true;  #@ kitty
+    kitty.enable = true;  #@ kitty
 
   # ── AI ──────────────────────────────────────────────────────────
     # antigravity.enable = true;  #@ antigravity  # unfree
@@ -69,14 +69,14 @@
     # rust.enable = true;  #@ rust  # rustup manages its own toolchains under ~/.rustup, the same as upstream. Use pkgs.cargo and pkgs.rustc instead if you would rather Nix pinned the compiler.
     # scala.enable = true;  #@ scala
     # symfony.enable = true;  #@ symfony  # unfree
-    # uv.enable = true;  #@ uv  # Astral's Python package and project manager. `nixarchy dev init python` gives each project its own; this one is for everywhere else.
+    uv.enable = true;  #@ uv  # Astral's Python package and project manager. `nixarchy dev init python` gives each project its own; this one is for everywhere else.
     # zig.enable = true;  #@ zig
 
   # ── Editor ──────────────────────────────────────────────────────
     # cursor.enable = true;  #@ cursor  # unfree
     # emacs.enable = true;  #@ emacs
     # helix.enable = true;  #@ helix
-    # vim.enable = true;  #@ vim
+    vim.enable = true;  #@ vim
     vscode.enable = true;  #@ vscode  # unfree
     # zed.enable = true;  #@ zed
 
@@ -91,7 +91,7 @@
     #   xbox-controllers.settings = { };  #@ xbox-controllers.settings
 
   # ── Preinstalls ─────────────────────────────────────────────────
-    # obsidian.enable = true;  #@ obsidian  # unfree — Preinstalled upstream, opt-in here because it is unfree. Theme syncing needs the Omarchy theme selected under Appearance > Themes in the app; omarchy-theme-set-obsidian writes it on every theme change. 
+    obsidian.enable = true;  #@ obsidian  # unfree — Preinstalled upstream, opt-in here because it is unfree. Theme syncing needs the Omarchy theme selected under Appearance > Themes in the app; omarchy-theme-set-obsidian writes it on every theme change. 
   };
 }
 
