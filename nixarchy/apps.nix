@@ -30,9 +30,9 @@
 
   # ── AI ──────────────────────────────────────────────────────────
     # antigravity.enable = true;  #@ antigravity  # unfree
-    # chatgpt.enable = true;  #@ chatgpt  # unfree
+    chatgpt.enable = true;  #@ chatgpt  # unfree
     # claude-code.enable = true;  #@ claude-code  # unfree
-    # codex.enable = true;  #@ codex
+    codex.enable = true;  #@ codex
     # dictation.enable = true;  #@ dictation  # Hold F9 to dictate, or toggle with Super+Ctrl+X. Downloads a ~150 MB whisper model on first activation, into your own data directory rather than the store. `~/.config/voxtype/config.toml` is seeded once and is then yours to edit. 
     #   dictation.settings = { };  #@ dictation.settings
     # gemini-cli.enable = true;  #@ gemini-cli
@@ -41,7 +41,7 @@
     # omarchy-voice.enable = true;  #@ omarchy-voice  # Speech into desktop actions. 7.2 GiB installed, most of it whisper and the Piper voice models. Desktop control, the wake word and notification logging each start off; turn on what you want in `programs.omarchy-voice`. 
     #   omarchy-voice.settings = { };  #@ omarchy-voice.settings
     # openclaw.enable = true;  #@ openclaw
-    # opencode.enable = true;  #@ opencode
+    opencode.enable = true;  #@ opencode
     # t3-code.enable = true;  #@ t3-code
 
   # ── Browser ─────────────────────────────────────────────────────
@@ -56,7 +56,7 @@
     # bun.enable = true;  #@ bun
     # clojure.enable = true;  #@ clojure
     # deno.enable = true;  #@ deno
-    # dotnet.enable = true;  #@ dotnet
+    dotnet.enable = true;  #@ dotnet
     # elixir.enable = true;  #@ elixir
     # git-lfs.enable = true;  #@ git-lfs  # Installs git-lfs and writes the LFS filter config system-wide, so cloning an LFS repo just works.
     #   git-lfs.settings = { };  #@ git-lfs.settings
@@ -77,7 +77,7 @@
     # emacs.enable = true;  #@ emacs
     # helix.enable = true;  #@ helix
     # vim.enable = true;  #@ vim
-    # vscode.enable = true;  #@ vscode  # unfree
+    vscode.enable = true;  #@ vscode  # unfree
     # zed.enable = true;  #@ zed
 
   # ── Gaming ──────────────────────────────────────────────────────
