@@ -12,6 +12,12 @@ in
 
 {
   imports = [
+    # nixarchy-apply copies ~/.config/nixarchy/{apps,services,advanced}.nix
+    # into the flake root as nixarchy-apps.nix. Importing it here is what
+    # actually applies the app/service selection (both nixarchy and
+    # nixarchy-vm share this configuration).
+    ../nixarchy-apps.nix
+
     # Common modules
     ../common/pkgs/default.nix
     ../common/modules/default.nix
