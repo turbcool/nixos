@@ -52,6 +52,16 @@ in
   # plugins); the shared module exists for wsl/hydenix.
   local.pkgs.python.enable = false;
 
+  # nixarchy's apps.dotnet (programs.nixarchy.apps.dotnet) installs the nixpkgs
+  # dotnet-sdk. common/pkgs/dotnet.nix is the shared custom-SDK module for
+  # wsl/hydenix; disable it here so only nixarchy's copy is on PATH.
+  local.pkgs.dotnet.enable = false;
+
+  # opencode is provided by nixarchy's apps.opencode; the agent-runtime still
+  # writes ~/.config/opencode/opencode.json, it just stops shipping its own
+  # opencode on this host.
+  agent.opencode.enable = false;
+
   i18n.defaultLocale = profile.locale;
 
   users.users.${username} = {

@@ -9,7 +9,8 @@
     ../../../hydenix/modules/hm/firefox.nix
     ../../../hydenix/modules/hm/helium.nix
     ../../../hydenix/modules/hm/remmina.nix
-    ../../../hydenix/modules/hm/vscode.nix
+    # vscode.nix is dropped here: nixarchy's apps.vscode owns installing VS Code
+    # (hydenix still imports its own copy).
     ../../../hydenix/modules/hm/wolf.nix
 
     ./kitty.nix
