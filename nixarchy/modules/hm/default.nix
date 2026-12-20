@@ -15,5 +15,6 @@
 
     ./kitty.nix
     ./fcitx5.nix
+    ./printer.nix
   ];
 }
