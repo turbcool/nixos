@@ -2,13 +2,7 @@
 
 # contributing
 
-this project uses [direnv](https://direnv.net/) for pre-commit hooks. please install it first:
-
-- **nix**: `nix-env -iA nixpkgs.direnv`
-- **macos**: `brew install direnv`
-- **ubuntu/debian**: `apt-get install direnv`
-
-then run `direnv allow` to enable the hooks
+Use `nix develop` from the repository root to enter the development shell.
 
 more documentation on the codebase can be found at [template README](template/README.md)
 

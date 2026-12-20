@@ -24,7 +24,7 @@ common/secrets/setup-agenix.sh [--skip-existing]   # interactive secret provisio
 # Or manually: agenix -e <secret>.age  (run from common/secrets/ where secrets.nix lives)
 
 # Devshell
-direnv allow   # run once after entering /etc/nixos; provides nixfmt, nixd, statix, agenix, jq
+nix develop    # enter the development shell; provides nixfmt, nixd, statix, agenix, jq
 
 # MCP tools (bladebro + donsetch) — installed per-user via npm into `$HOME/.npm/`
 # (NixOS-wiki home approach; prefix set by programs.npm in common/pkgs/dev.nix).
@@ -51,7 +51,7 @@ claude mcp add -s user donsetch -- ~/.npm/bin/donsetch mcp
 - **`common/`** — shared across both hosts:
   - `pkgs/` — system package lists (cli, dev, database, dotnet, networking, python)
   - `modules/` — system modules (agent, cert, docker, git, nix, profile, shell); `profile.nix` defines `local.profile` options (username, email, timezone, locale), `agent.nix` is the *entire* host side of the agent runtime (`agent.agenixDir` + `agent.skills.sources`)
-  - `hm/` — shared Home Manager modules (agent-skills, calendar, cli, direnv, neovim, opencode, ssh, tmux, zoxide)
+  - `hm/` — shared Home Manager modules (agent-skills, calendar, cli, neovim, opencode, ssh, tmux, zoxide)
   - `secrets/` — agenix secrets and `secrets.nix` (public key manifest)
 - **`hydenix/`** — desktop-only:
   - `configuration.nix` — host identity, `local.features` toggles, Home Manager + hydenix HM wiring
@@ -171,7 +171,6 @@ Known container gaps: `bladebro`/`donsetch` stay a runtime `npm i -g` (need manu
 - `home-manager.useGlobalPkgs = true` — HM uses system pkgs, don't add packages only in HM
 - agenix `secrets.nix` must be in the directory where you run `agenix -e` (or paths won't resolve)
 - `hydenix/hardware-configuration.nix` is auto-generated, not committed to the template
-- The devshell uses `use flake` via `.envrc` — run `direnv allow` once; `.direnv/` is gitignored
 - **The nixarchy host must never import `inputs.hydenix.nixosModules.default`.** nixarchy sets
   `programs.hyprland.package` at *plain* priority (Omarchy *is* Hyprland, see its
   `modules/nixos.nix`) and hydenix sets it at plain priority too — two plain definitions is
