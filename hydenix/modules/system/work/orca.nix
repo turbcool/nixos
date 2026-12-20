@@ -17,10 +17,10 @@
 
 let
   cfg = config.local.features.work;
-  version = "1.4.197";
+  version = "1.4.315";
   src = pkgs.fetchurl {
     url = "https://github.com/stablyai/orca/releases/download/v${version}/orca-linux.AppImage";
-    hash = "sha256-S8hGLRUf8BD6pUxka7FtzFR0v2ZO7V7FAoGC15kmQWs=";
+    hash = "sha256-MRTprGCTvRDHXoDaKSOp1kOgR0ZrEBOADammuFVB0/w=";
   };
   appimageContents = pkgs.appimageTools.extractType2 {
     pname = "orca";
