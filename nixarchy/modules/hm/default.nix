@@ -14,6 +14,7 @@
     ../../../hydenix/modules/hm/wolf.nix
 
     ./kitty.nix
+    ./kraftgift.nix
     ./fcitx5.nix
     ./printer.nix
   ];

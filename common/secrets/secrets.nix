@@ -22,6 +22,7 @@ builtins.listToAttrs (
     "gitlab-skyori-token.age"
     "git-naidanov.age"
     "kraftgift-mcp.age"
+    "kraftgift-cms-mcp.age"
     "vm-ai-neoplatform.age"
     "vm-ai-proinfoservice.age"
     "vm-ai-skyori.age"
