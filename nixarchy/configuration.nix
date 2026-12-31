@@ -87,6 +87,8 @@ in
 
   networking.hostName = "nixarchy";
 
+  environment.systemPackages = [ (pkgs.callPackage ./kyllene.nix { }) ];
+
   programs.nixarchy = {
     enable = true;
 
